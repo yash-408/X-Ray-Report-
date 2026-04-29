@@ -1,0 +1,21 @@
+# Virtual Environment
+xray_env/
+venv/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Logs
+*.log
+indiana_projections.csv
+indiana_reports.csv
+balanced_dataset/
+outputs/
+_originals_backup/
+
+# IDEs
+.vscode/
+.idea/
